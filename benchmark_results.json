@@ -1,0 +1,38 @@
+{
+  "subnet": "VeriOpt v2 \u2014 Proof of Feasibility & Objective Value Subnet",
+  "n_epochs": 25,
+  "before_exact_hash_only": {
+    "use_hamming_clustering": false,
+    "avg_honest_improvement_pct": 13.0,
+    "honest_share_pct": 57.78,
+    "sybil_1bit_cartel_share_pct": 42.22,
+    "all_adversarial_share_pct": 42.22,
+    "final_simulated_weights": {
+      "UID_0 (Honest SA Solver)": 0.5778,
+      "UID_1 (Honest Local-Swap Solver)": 0.0,
+      "UID_2 (Lazy Baseline Copier)": 0.0,
+      "UID_3 (Exact Solution Thief)": 0.0,
+      "UID_4 (1-Bit Flip Sybil #1)": 0.1784,
+      "UID_5 (1-Bit Flip Sybil #2)": 0.1321,
+      "UID_6 (1-Bit Flip Sybil #3)": 0.1117,
+      "UID_7 (Infeasible Spammer)": 0.0
+    }
+  },
+  "after_hamming_cluster_cap": {
+    "use_hamming_clustering": true,
+    "avg_honest_improvement_pct": 13.0,
+    "honest_share_pct": 100.0,
+    "sybil_1bit_cartel_share_pct": 0.0,
+    "all_adversarial_share_pct": 0.0,
+    "final_simulated_weights": {
+      "UID_0 (Honest SA Solver)": 1.0,
+      "UID_1 (Honest Local-Swap Solver)": 0.0,
+      "UID_2 (Lazy Baseline Copier)": 0.0,
+      "UID_3 (Exact Solution Thief)": 0.0,
+      "UID_4 (1-Bit Flip Sybil #1)": 0.0,
+      "UID_5 (1-Bit Flip Sybil #2)": 0.0,
+      "UID_6 (1-Bit Flip Sybil #3)": 0.0,
+      "UID_7 (Infeasible Spammer)": 0.0
+    }
+  }
+}
